@@ -1,0 +1,52 @@
+Subject: Technical Challenge Submission - Project Contextualizer Pipeline
+
+Dear Proplens AI Team,
+
+I am submitting my technical challenge solution for the Founding AI Engineer - Data Pipelines position.
+
+GitHub Repository:
+https://github.com/YOUR_USERNAME/project-contextualizer-pipeline
+
+Demo Video:
+[YOUR_VIDEO_LINK - YouTube, Google Drive, or Dropbox]
+
+## Summary
+
+I have implemented a complete data pipeline that extracts structured and unstructured information from real estate and construction documents. The solution includes:
+
+### Source Code
+- ✅ Complete Prefect 3 flow with tasks for document extraction
+- ✅ Django models and API endpoints (Django Ninja)
+- ✅ PDF extraction services for URA Circular, Project Schedule, and Construction Costing documents
+- ✅ PostgreSQL integration via dltHub for structured data storage
+- ✅ ChromaDB vector store integration for semantic search
+- ✅ Comprehensive error handling and logging
+
+### Test Results
+- ✅ Automated test suite using pytest and pytest-django
+- ✅ [X] tests passing (see TEST_RESULTS.md in repository)
+- ✅ PostgreSQL: [X] tasks, [X] cost items, [X] images extracted
+- ✅ ChromaDB semantic search verified and working
+- ✅ Image extraction with labels/tags functional
+
+### Key Features
+1. **Structured Data Extraction**: Extracts project tasks, cost items, and regulatory rules into PostgreSQL
+2. **Unstructured Data**: Full-text extraction with semantic search capabilities via ChromaDB
+3. **Image Extraction**: Extracts images from documents (especially URA Circular) with contextual labels
+4. **Robust Error Handling**: Comprehensive retry logic and graceful error handling
+5. **API Interface**: RESTful API endpoints for triggering extraction and querying results
+
+### Documentation
+- Complete README.md with setup instructions
+- Test results documentation (TEST_RESULTS.md)
+- SQL query results showing extracted data (SQL_QUERY_RESULTS.md)
+- Semantic search examples (SEMANTIC_SEARCH_RESULTS.md)
+
+The repository is ready for review. All code is documented, tested, and follows best practices.
+
+Thank you for considering my submission. I look forward to hearing from you.
+
+Best regards,
+[Your Name]
+[Your Email]
+[Your Phone Number (optional)]

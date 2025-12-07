@@ -1,0 +1,43 @@
+services:
+  - type: web
+    name: project-contextualizer-api
+    env: python
+    buildCommand: pip install -r requirements.txt && python manage.py migrate
+    startCommand: gunicorn project_contextualizer.wsgi:application
+    envVars:
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEBUG
+        value: False
+      - key: ALLOWED_HOSTS
+        value: project-contextualizer-api.onrender.com
+      - key: DB_NAME
+        fromDatabase:
+          name: project-contextualizer-db
+          property: database
+      - key: DB_USER
+        fromDatabase:
+          name: project-contextualizer-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: project-contextualizer-db
+          property: password
+      - key: DB_HOST
+        fromDatabase:
+          name: project-contextualizer-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: project-contextualizer-db
+          property: port
+      - key: CHROMADB_PATH
+        value: /tmp/chroma_db
+      - key: PREFECT_API_URL
+        value: http://localhost:4200/api
+
+databases:
+  - name: project-contextualizer-db
+    plan: free
+    databaseName: project_contextualizer
+    user: postgres

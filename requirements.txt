@@ -1,0 +1,40 @@
+# Django and Django Ninja
+Django==4.2.7
+django-ninja==1.0.1
+django-ninja-extra==0.20.0
+psycopg2-binary==2.9.9
+
+# Prefect
+prefect==3.0.0
+prefect-django==0.1.0
+
+# PDF Processing
+pdfplumber==0.10.3
+pypdf==4.0.0
+pymupdf==1.23.8
+camelot-py[cv]==0.11.0
+Pillow==10.1.0
+
+# Vector Database
+chromadb==0.4.18
+sentence-transformers==2.2.2
+
+# Data Transformation
+dlt==0.3.16
+
+# LLM (optional, for advanced extraction)
+openai==1.3.7
+
+# Logging
+loguru==0.7.2
+
+# Testing
+pytest==7.4.3
+pytest-django==4.7.0
+pytest-asyncio==0.21.1
+
+# Utilities
+python-dotenv==1.0.0
+pydantic==2.5.0
+numpy==1.24.3
+pandas==2.1.3
